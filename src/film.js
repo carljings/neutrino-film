@@ -25,6 +25,6 @@ export function renderAt(t) {
   for (const [id, a, b] of active) { REG[id].overlay?.(ctx, t, { a, b, lt: t - a }); g.normal(); }
   for (const ch of CHAPTERS) chapterTag(ctx, t, ch);
   for (const cap of CAPTIONS) if (t >= cap.t0 && t < cap.t1) caption(ctx, cap, t);
-  g.fade(Math.min(seg(t, 0, 0.6), 1 - seg(t, DUR - 1.3, DUR - 0.05)));
+  g.fade(Math.min(seg(t, 0, 0.6), 1 - seg(t, DUR - 2.6, DUR - 0.05)));
 }
 

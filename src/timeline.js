@@ -2,7 +2,7 @@
 
 export const FPS = 30;
 export const BEAT = 0.5; // 120 BPM grid
-export const DUR = 184;
+export const DUR = 192;
 export const FLUX = 6.5e10; // solar neutrinos through each square centimetre at Earth, per second
 
 export const CUE = {
@@ -31,8 +31,8 @@ export const CUE = {
   nova: [140.8, 155.8], collapse: 143.2, burst: 143.5, light: 147.2, events: [146.4, 154.6],
   ice: [155.2, 166.8], track: 157.2, track2: 162.3, nobel: [161.8, 166.6],
   // Finale
-  cosmos: [166.0, 180.4],
-  end: [178.6, 184], title2: [179.2, 184],
+  cosmos: [166.0, 182.4],
+  end: [180.4, 192], title2: [182.6, 192],
 };
 
 export const SCENES = [
@@ -47,8 +47,8 @@ export const SCENES = [
   ['mass', 131.4, 141.6],
   ['nova', 140.6, 156.2],
   ['ice', 155.0, 167.2],
-  ['cosmos', 165.8, 180.8],
-  ['rain', 178.4, 184],
+  ['cosmos', 165.8, 182.8],
+  ['rain', 180.2, 192],
 ];
 
 // Chinese on top, English below. {braces} mark words drawn in the accent colour.
@@ -86,8 +86,9 @@ export const CAPTIONS = [
   [155.6, 161.6, '如今，南极冰下的“眼睛”，正追踪几十亿光年外的中微子。', 'Today, eyes deep in Antarctic ice follow neutrinos from billions of light-years away.'],
   [161.8, 166.4, '2026 年，冰立方的开创者哈尔岑获得诺贝尔物理学奖。', "In 2026, IceCube's pioneer, Francis Halzen, won the {Nobel Prize} in Physics."],
   [166.4, 171.0, '大爆炸留下的中微子，至今仍充满整个宇宙。', 'Neutrinos left over from the Big Bang still fill the universe.'],
-  [171.2, 175.4, '它为什么这么轻？宇宙为什么由物质构成？', 'Why are they so light? Why is the universe made of matter?'],
-  [175.6, 179.0, '答案，也许就藏在这些幽灵里。', 'The answers may be hiding in these ghosts.'],
+  [171.4, 175.8, '它为什么这么轻？宇宙为什么由物质构成？', 'Why are they so light? Why is the universe made of matter?'],
+  [176.2, 180.4, '答案，也许就藏在这些幽灵里。', 'The answers may be hiding in these ghosts.'],
+  [186.4, 190.4, '此刻，它们仍在穿过你。', 'And right now, they are still passing through you.'],
 ].map(([t0, t1, zh, en]) => ({ t0, t1, zh, en }));
 
 export const CHAPTERS = [

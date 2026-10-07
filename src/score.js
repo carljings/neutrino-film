@@ -247,15 +247,24 @@ export async function renderScore() {
   noise(CUE.nobel[0], 3.5, { type: 'highpass', f0: 6000, gain: 0.012, shape: 'swell', attack: 0.6, release: 2.5, send: 0.8 });
   for (const e of DOM_EVENTS) pluck(e.t, MAJ[Math.min(MAJ.length - 1, Math.floor(e.k * 11))] + 12, { gain: 0.028 * Math.min(1, e.q + 0.3), decay: 1.0, pan: e.k * 1.4 - 0.7, bright: 4200 });
 
-  // ── Finale: the universe full of them; questions; the title (everything after the prize starts 4 s later than in v1.0)
-  const S = 4;
-  seq([[162.0 + S, 167.2 + S, 'Bm7'], [167.2 + S, 171.6 + S, 'Gmaj7'], [171.6 + S, 175.2 + S, 'A7sus'], [175.2 + S, 178.6 + S, 'Dmaj9']], i => ({ gain: 0.02 + i * 0.003, cutoff: 1600 + i * 300, attack: 1.6, release: i === 3 ? 3 : 1.4 }));
-  drone(162.2 + S, 178.4 + S, 26, { gain: 0.05, attack: 3, release: 2 });
-  [[163.0, 78], [165.0, 81], [167.4, 76], [169.4, 74], [171.8, 73], [173.8, 76]].forEach(([t, n]) => bell(t + S, n, { gain: 0.04, decay: 4, ratio: 2.76, index: 1 }));
-  boom(175.3 + S, 0.25);
-  bell(175.4 + S, 74, { gain: 0.07, decay: 5 }); bell(175.45 + S, 81, { gain: 0.05, decay: 5 }); bell(175.5 + S, 86, { gain: 0.035, decay: 5 });
-  for (const e of SPARK_EVENTS.filter(e => e.end)) bell(e.t, MAJ[7 + Math.floor((e.x * 0.5 + 0.5) * 6)], { gain: 0.01, decay: 1.4, ratio: 2.76, index: 0.8, pan: e.x * 0.8, send: 0.6 });
-  noise(174.6 + S, 5.0, { type: 'highpass', f0: 3500, gain: 0.015, shape: 'swell', attack: 1.2, release: 2.4, send: 0.5 });
+  // ── Finale: the universe full of them; questions; the title; a long, resolved ending
+  const E = CUE.end[0], T = CUE.title2[0];
+  seq([[166.0, 171.4, 'Bm7'], [171.4, 176.2, 'Gmaj7'], [176.2, 180.6, 'A7sus']], i => ({ gain: 0.02 + i * 0.003, cutoff: 1600 + i * 300, attack: 1.6, release: 1.6 }));
+  pad(180.6, DUR - 3.2, CH.Dmaj9, { gain: 0.026, cutoff: 2200, attack: 1.4, release: 3.0 });
+  pad(184.0, DUR - 3.0, [62, 69, 74, 78], { gain: 0.012, cutoff: 3000, attack: 3.0, release: 3.0, pan: 0.6 });
+  drone(166.2, DUR - 3.0, 26, { gain: 0.05, attack: 3, release: 2.8 });
+  [[167.0, 78], [169.0, 81], [171.6, 76], [173.6, 74], [176.4, 73], [178.4, 76]].forEach(([t, n]) => bell(t, n, { gain: 0.04, decay: 4, ratio: 2.76, index: 1 }));
+  boom(E + 0.5, 0.25);
+  bell(E + 0.6, 74, { gain: 0.07, decay: 6 }); bell(E + 0.65, 81, { gain: 0.05, decay: 6 }); bell(E + 0.7, 86, { gain: 0.035, decay: 6 });
+  for (const e of SPARK_EVENTS.filter(e => e.end)) bell(e.t, MAJ[7 + Math.floor((e.x * 0.5 + 0.5) * 6)], { gain: 0.009, decay: 1.6, ratio: 2.76, index: 0.8, pan: e.x * 0.8, send: 0.6 });
+  noise(E, 7.0, { type: 'highpass', f0: 3500, gain: 0.014, shape: 'swell', attack: 1.4, release: 4.5, send: 0.5 });
+  // the title, the counter, and the closing line, each with its own bell
+  bell(T + 0.5, 78, { gain: 0.05, decay: 6, pan: -0.2 });
+  [86, 90, 93].forEach((n, i) => bell(T + 1.9 + i * 0.12, n, { gain: 0.022, decay: 3, ratio: 2.76, index: 0.8, pan: (i - 1) * 0.4 }));
+  bell(186.5, 74, { gain: 0.06, decay: 7 }); bell(186.55, 69, { gain: 0.04, decay: 7 });
+  kick(186.5, { gain: 0.12, f0: 60, f1: 30, decay: 2.5 });
+  // single ghosts again, as at the very start
+  for (const e of PASS_EVENTS.slice(0, 4)) ping(e.t + 182.8, 1600 + 1400 * (e.pan * 0.5 + 0.5), { gain: 0.02 * e.b, decay: 0.6, pan: e.pan, send: 0.7 });
 
   return ctx.startRendering();
 }

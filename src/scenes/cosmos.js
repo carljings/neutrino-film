@@ -68,9 +68,9 @@ export function overlay(ctx, t) {
   duo(ctx, '宇宙中微子背景', 'COSMIC NEUTRINO BACKGROUND', 960, 150, { alpha: la, align: 'center', zhSize: 28, enSize: 14, color: [190, 225, 255] });
   label(ctx, '每立方厘米约 336 个 · 来自大爆炸后的第 1 秒', 960, 226, { size: 17, font: F.zh, alpha: la * 0.85, align: 'center', spacing: 3 });
   label(ctx, '≈ 336 PER CUBIC CENTIMETRE · SINCE ONE SECOND AFTER THE BIG BANG', 960, 254, { size: 12, alpha: la * 0.65, align: 'center', spacing: 2 });
-  const qa = win(t, 171.4, 175.6, 0.8, 0.8) * a;
+  const qa = win(t, 171.6, 175.8, 0.8, 0.8) * a;
   zhen(ctx, '它是自己的反粒子吗？', 'IS IT ITS OWN ANTIPARTICLE?', 960, 190, { alpha: qa * 0.85, align: 'center', zhSize: 22, enSize: 13, color: [210, 200, 255] });
-  const ea = win(t, 175.8, 179.4, 0.8, 0.8) * a;
+  const ea = win(t, 176.4, 180.4, 0.8, 0.8) * a;
   label(ctx, '仍在寻找答案 · THE SEARCH GOES ON', 960, 170, { size: 15, font: F.zh, alpha: ea * 0.8, align: 'center', spacing: 4 });
   label(ctx, 'JUNO 江门 · DUNE · HYPER-KAMIOKANDE · KM3NeT · ICECUBE · KATRIN', 960, 206, { size: 15, alpha: ea * 0.7, align: 'center', spacing: 3, color: [190, 225, 255] });
 }

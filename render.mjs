@@ -151,7 +151,7 @@ try {
     // Bilingual subtitles from the timeline, plus the closing title
     const { CAPTIONS, CUE } = await import('./src/timeline.js');
     const extra = [{ t0: CUE.title1[0] + 1.6, t1: CUE.title1[1], zh: 'ν · 中微子', en: 'ν · Neutrino' },
-      { t0: CUE.title2[0] + 0.6, t1: CUE.title2[1], zh: 'ν · 中微子 · 幽灵粒子', en: 'ν · Neutrino · The ghost particle' }];
+      { t0: CUE.title2[0] + 0.6, t1: CUE.title2[0] + 3.8, zh: 'ν · 中微子 · 幽灵粒子', en: 'ν · Neutrino · The ghost particle' }];
     const all = [...CAPTIONS, ...extra].sort((p, q) => p.t0 - q.t0);
     const ts = x => { const ms = Math.round(x * 1000), h = Math.floor(ms / 3600000), m = Math.floor(ms / 60000) % 60, sec = Math.floor(ms / 1000) % 60; return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(sec).padStart(2, '0')},${String(ms % 1000).padStart(3, '0')}`; };
     const body = all.map((c, i) => `${i + 1}\n${ts(c.t0)} --> ${ts(c.t1)}\n${c.zh.replace(/[{}]/g, '')}\n${c.en.replace(/[{}]/g, '')}\n`).join('\n');

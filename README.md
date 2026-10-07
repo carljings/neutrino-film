@@ -1,11 +1,11 @@
 # ν · The Ghost Particle (source)
 
-An original 3:04 film about neutrinos: where they come from, why they pass through everything, how we finally caught them, why they went missing, how they change, what they tell us about exploding stars, and what they still hide. Every frame is drawn by JavaScript on an HTML canvas and every sound is synthesized with Web Audio. No video-generation model, footage, photographs or audio samples are used. The Earth's coastlines and city lights are drawn from Natural Earth's public-domain vector data.
+An original 3:12 film about neutrinos: where they come from, why they pass through everything, how we finally caught them, why they went missing, how they change, what they tell us about exploding stars, and what they still hide. Every frame is drawn by JavaScript on an HTML canvas and every sound is synthesized with Web Audio. No video-generation model, footage, photographs or audio samples are used. The Earth's coastlines and city lights are drawn from Natural Earth's public-domain vector data.
 
 | | |
 |---|---|
 | Film | `neutrino.mp4` |
-| Length | 3:04 (184 s) |
+| Length | 3:12 (192 s) |
 | Picture | 1920 × 1080, 30 fps, H.264 |
 | Sound | AAC stereo 48 kHz, mastered to −14 LUFS |
 | Subtitles | Burned in (Chinese and English) and in `neutrino.srt` |
@@ -25,7 +25,7 @@ Requirements: Node.js 18 or newer, Google Chrome or Chromium, ffmpeg, about 2 GB
 
 ```sh
 npm install
-node render.mjs --frames=0:184 --workers=4   # all 5,520 frames → out/frames (resumable)
+node render.mjs --frames=0:192 --workers=4   # all 5,760 frames → out/frames (resumable)
 node render.mjs --audio                       # soundtrack → out/mix.wav
 node render.mjs --encode                      # master and mux → out/neutrino.mp4
 node render.mjs --srt                         # subtitles → out/neutrino.srt
