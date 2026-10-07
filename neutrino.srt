@@ -1,0 +1,179 @@
+1
+00:00:00,800 --> 00:00:04,600
+此刻，有东西正在穿过你。
+Right now, something is passing through you.
+
+2
+00:00:05,000 --> 00:00:10,200
+每秒约 650 亿 个，穿过你指甲盖大小的地方。
+About 65 billion every second, through a spot the size of your thumbnail.
+
+3
+00:00:10,600 --> 00:00:13,400
+你毫无感觉。
+You don't feel a thing.
+
+4
+00:00:14,200 --> 00:00:17,000
+ν · 中微子
+ν · Neutrino
+
+5
+00:00:17,400 --> 00:00:21,800
+它们诞生在太阳的核心。
+They are born in the core of the Sun.
+
+6
+00:00:22,400 --> 00:00:27,000
+四个氢核聚变成一个氦核，放出光和热——
+Four hydrogen nuclei fuse into one helium nucleus, releasing light and heat—
+
+7
+00:00:27,200 --> 00:00:31,200
+——还有两个中微子。
+—and two neutrinos.
+
+8
+00:00:31,800 --> 00:00:36,800
+光在太阳里跌跌撞撞，要上万年才能逃出来。
+Light stumbles through the Sun for over ten thousand years before it escapes.
+
+9
+00:00:37,200 --> 00:00:42,200
+中微子两秒就冲出太阳，八分钟后抵达地球。
+A neutrino is out in two seconds, and reaches Earth eight minutes later.
+
+10
+00:00:43,200 --> 00:00:47,600
+白天，它们从天而降；
+By day, they pour down from the sky;
+
+11
+00:00:47,800 --> 00:00:53,800
+到了夜里，它们穿过整个地球，从你脚下冒出来。
+at night, they pass through the whole Earth and come up beneath your feet.
+
+12
+00:00:54,800 --> 00:00:59,200
+它们不带电，几乎不和任何东西发生作用。
+They carry no charge, and almost never interact with anything.
+
+13
+00:00:59,600 --> 00:01:03,000
+就算砌一堵一光年厚的铅墙——
+Even a wall of lead a light-year thick—
+
+14
+00:01:03,200 --> 00:01:06,800
+——大多数也能径直穿过。
+—would let most of them straight through.
+
+15
+00:01:07,400 --> 00:01:11,800
+1930 年，泡利预言了这种看不见的粒子。
+In 1930, Wolfgang Pauli predicted this invisible particle.
+
+16
+00:01:12,000 --> 00:01:15,600
+他担心，永远没人能探测到它。
+He feared no one would ever detect it.
+
+17
+00:01:16,000 --> 00:01:20,400
+26 年后，人们在核反应堆旁抓住了它。
+Twenty-six years later, it was caught beside a nuclear reactor.
+
+18
+00:01:20,800 --> 00:01:25,400
+想看见幽灵，先躲到地下一千米。
+To see a ghost, first hide a kilometre underground.
+
+19
+00:01:26,000 --> 00:01:30,800
+五万吨超纯水，四周是一万一千只“眼睛”。
+Fifty thousand tonnes of ultra-pure water, watched by eleven thousand eyes.
+
+20
+00:01:31,200 --> 00:01:37,600
+偶尔，一个中微子撞上水中的粒子，激起一圈蓝光。
+Once in a while, a neutrino strikes a particle in the water and sets off a ring of blue light.
+
+21
+00:01:40,200 --> 00:01:45,000
+可是，来自太阳的中微子，只数到预言的三分之一。
+But only a third of the predicted solar neutrinos showed up.
+
+22
+00:01:45,200 --> 00:01:49,200
+其余的去哪儿了？这个谜持续了三十年。
+Where were the rest? The mystery lasted thirty years.
+
+23
+00:01:49,800 --> 00:01:54,000
+答案是：中微子在路上会“变身”。
+The answer: neutrinos change along the way.
+
+24
+00:01:54,200 --> 00:01:59,400
+电子型、μ 子型、τ 子型，三种身份来回切换。
+Electron, muon, tau: they keep switching between three identities.
+
+25
+00:02:00,000 --> 00:02:05,400
+早期的探测器只认得电子型，自然少了一大半。
+Early detectors could only see the electron type, so most went unseen.
+
+26
+00:02:05,800 --> 00:02:11,000
+把三种都数上，总数和预言吻合。
+Count all three types, and the total matches the prediction.
+
+27
+00:02:12,200 --> 00:02:16,000
+会变身，就说明它有质量——
+Changing means they have mass—
+
+28
+00:02:16,200 --> 00:02:20,800
+可它比电子轻至少一百万倍。
+yet they are at least a million times lighter than an electron.
+
+29
+00:02:21,200 --> 00:02:25,600
+1987 年，16.8 万光年外，一颗恒星爆炸了。
+In 1987, a star exploded 168,000 light-years away.
+
+30
+00:02:25,800 --> 00:02:30,400
+它的中微子比光早三小时到达地球——
+Its neutrinos reached Earth three hours ahead of its light—
+
+31
+00:02:30,600 --> 00:02:34,800
+探测器抓住了其中二十几个。
+and detectors caught about two dozen of them.
+
+32
+00:02:35,600 --> 00:02:41,600
+如今，南极冰下的“眼睛”，正追踪几十亿光年外的中微子。
+Today, eyes deep in Antarctic ice follow neutrinos from billions of light-years away.
+
+33
+00:02:42,400 --> 00:02:47,000
+大爆炸留下的中微子，至今仍充满整个宇宙。
+Neutrinos left over from the Big Bang still fill the universe.
+
+34
+00:02:47,200 --> 00:02:51,400
+它为什么这么轻？宇宙为什么由物质构成？
+Why are they so light? Why is the universe made of matter?
+
+35
+00:02:51,600 --> 00:02:55,000
+答案，也许就藏在这些幽灵里。
+The answers may be hiding in these ghosts.
+
+36
+00:02:55,800 --> 00:03:00,000
+ν · 中微子 · 幽灵粒子
+ν · Neutrino · The ghost particle
