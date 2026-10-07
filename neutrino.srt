@@ -159,21 +159,26 @@ and detectors caught about two dozen of them.
 Today, eyes deep in Antarctic ice follow neutrinos from billions of light-years away.
 
 33
-00:02:42,400 --> 00:02:47,000
+00:02:41,800 --> 00:02:46,400
+2026 年，冰立方的开创者哈尔岑获得诺贝尔物理学奖。
+In 2026, IceCube's pioneer, Francis Halzen, won the Nobel Prize in Physics.
+
+34
+00:02:46,400 --> 00:02:51,000
 大爆炸留下的中微子，至今仍充满整个宇宙。
 Neutrinos left over from the Big Bang still fill the universe.
 
-34
-00:02:47,200 --> 00:02:51,400
+35
+00:02:51,200 --> 00:02:55,400
 它为什么这么轻？宇宙为什么由物质构成？
 Why are they so light? Why is the universe made of matter?
 
-35
-00:02:51,600 --> 00:02:55,000
+36
+00:02:55,600 --> 00:02:59,000
 答案，也许就藏在这些幽灵里。
 The answers may be hiding in these ghosts.
 
-36
-00:02:55,800 --> 00:03:00,000
+37
+00:02:59,800 --> 00:03:04,000
 ν · 中微子 · 幽灵粒子
 ν · Neutrino · The ghost particle

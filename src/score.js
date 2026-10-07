@@ -238,18 +238,24 @@ export async function renderScore() {
   pad(CUE.light, 155.6, CH.Dmaj9, { gain: 0.022, cutoff: 2400, attack: 0.6, release: 2 });
   noise(CUE.light, 3, { type: 'bandpass', f0: 800, f1: 300, q: 0.6, gain: 0.05, send: 0.6 });
   kick(CUE.light, { gain: 0.25, f0: 80, f1: 32, decay: 1.6 });
-  seq([[155.4, 159.4, 'Gmaj7'], [159.4, 163.0, 'Em7']], { gain: 0.016, cutoff: 1800, attack: 1.2, release: 1.6 });
-  zip(CUE.track - 0.8, 300, 1800, 0.8, { gain: 0.025 });
+  seq([[155.4, 159.4, 'Gmaj7'], [159.4, 161.8, 'Em7']], { gain: 0.016, cutoff: 1800, attack: 1.2, release: 1.2 });
+  zip(CUE.track - 0.8, 300, 1800, 0.8, { gain: 0.025 }); zip(CUE.track2 - 0.8, 300, 1800, 0.8, { gain: 0.022, pan: 0.3 });
+  // the 2026 Nobel Prize: a bright, rising fanfare of bells over a warm chord
+  pad(CUE.nobel[0], CUE.nobel[1], CH.Dmaj9, { gain: 0.022, cutoff: 2600, attack: 0.8, release: 1.6 });
+  kick(CUE.nobel[0], { gain: 0.15, f0: 80, f1: 34, decay: 1.4 });
+  [74, 78, 81, 86, 90].forEach((n, i) => bell(CUE.nobel[0] + 0.05 + i * 0.16, n, { gain: 0.055 - i * 0.005, decay: 4, pan: (i - 2) * 0.25 }));
+  noise(CUE.nobel[0], 3.5, { type: 'highpass', f0: 6000, gain: 0.012, shape: 'swell', attack: 0.6, release: 2.5, send: 0.8 });
   for (const e of DOM_EVENTS) pluck(e.t, MAJ[Math.min(MAJ.length - 1, Math.floor(e.k * 11))] + 12, { gain: 0.028 * Math.min(1, e.q + 0.3), decay: 1.0, pan: e.k * 1.4 - 0.7, bright: 4200 });
 
-  // ── Finale: the universe full of them; questions; the title
-  seq([[162.0, 167.2, 'Bm7'], [167.2, 171.6, 'Gmaj7'], [171.6, 175.2, 'A7sus'], [175.2, 178.6, 'Dmaj9']], i => ({ gain: 0.02 + i * 0.003, cutoff: 1600 + i * 300, attack: 1.6, release: i === 3 ? 3 : 1.4 }));
-  drone(162.2, 178.4, 26, { gain: 0.05, attack: 3, release: 2 });
-  [[163.0, 78], [165.0, 81], [167.4, 76], [169.4, 74], [171.8, 73], [173.8, 76]].forEach(([t, n]) => bell(t, n, { gain: 0.04, decay: 4, ratio: 2.76, index: 1 }));
-  boom(175.3, 0.25);
-  bell(175.4, 74, { gain: 0.07, decay: 5 }); bell(175.45, 81, { gain: 0.05, decay: 5 }); bell(175.5, 86, { gain: 0.035, decay: 5 });
+  // ── Finale: the universe full of them; questions; the title (everything after the prize starts 4 s later than in v1.0)
+  const S = 4;
+  seq([[162.0 + S, 167.2 + S, 'Bm7'], [167.2 + S, 171.6 + S, 'Gmaj7'], [171.6 + S, 175.2 + S, 'A7sus'], [175.2 + S, 178.6 + S, 'Dmaj9']], i => ({ gain: 0.02 + i * 0.003, cutoff: 1600 + i * 300, attack: 1.6, release: i === 3 ? 3 : 1.4 }));
+  drone(162.2 + S, 178.4 + S, 26, { gain: 0.05, attack: 3, release: 2 });
+  [[163.0, 78], [165.0, 81], [167.4, 76], [169.4, 74], [171.8, 73], [173.8, 76]].forEach(([t, n]) => bell(t + S, n, { gain: 0.04, decay: 4, ratio: 2.76, index: 1 }));
+  boom(175.3 + S, 0.25);
+  bell(175.4 + S, 74, { gain: 0.07, decay: 5 }); bell(175.45 + S, 81, { gain: 0.05, decay: 5 }); bell(175.5 + S, 86, { gain: 0.035, decay: 5 });
   for (const e of SPARK_EVENTS.filter(e => e.end)) bell(e.t, MAJ[7 + Math.floor((e.x * 0.5 + 0.5) * 6)], { gain: 0.01, decay: 1.4, ratio: 2.76, index: 0.8, pan: e.x * 0.8, send: 0.6 });
-  noise(174.6, 5.0, { type: 'highpass', f0: 3500, gain: 0.015, shape: 'swell', attack: 1.2, release: 2.4, send: 0.5 });
+  noise(174.6 + S, 5.0, { type: 'highpass', f0: 3500, gain: 0.015, shape: 'swell', attack: 1.2, release: 2.4, send: 0.5 });
 
   return ctx.startRendering();
 }

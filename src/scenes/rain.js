@@ -1,7 +1,7 @@
 // rain.js: the prologue and the last card. Neutrinos stream through a 1 cm² window while a counter adds 65 billion
 // every second; the title ν forms out of rare flashes. The film ends on the same window, the counter still running.
 import { clamp, lerp, seg, smooth, easeOut, win, hash, textPoints } from '../lib.js';
-import { CUE, FLUX } from '../timeline.js';
+import { CUE, FLUX, DUR } from '../timeline.js';
 import { F, C, label, zhen } from '../text.js';
 import { NU, makeStream, drawRain } from '../nu.js';
 
@@ -14,7 +14,7 @@ const [E0, E1] = CUE.end;
 let NEAR, FAR, GLYPH = [];
 
 const rateOpen = t => (t < 3.6 ? 0 : lerp(1.2, 44, Math.pow(smooth(seg(t, 3.6, 11.5)), 1.3)) + 38 * smooth(seg(t, 12.2, 14.6)));
-const rateEnd = t => 46 * smooth(seg(t, E0, E0 + 1.2)) * (1 - 0.5 * seg(t, 178.6, 180));
+const rateEnd = t => 46 * smooth(seg(t, E0, E0 + 1.2)) * (1 - 0.5 * seg(t, DUR - 1.4, DUR));
 
 // "325,000,000,000"
 export const commas = v => { const s = Math.floor(v).toString(); let o = ''; for (let i = 0; i < s.length; i++) { if (i && (s.length - i) % 3 === 0) o += ','; o += s[i]; } return o; };
@@ -22,8 +22,8 @@ export const commas = v => { const s = Math.floor(v).toString(); let o = ''; for
 export function init() {
   // a few hand-placed first ghosts, then a Poisson downpour
   const first = [[0.7, 0.04, 0.05], [2.0, -0.18, 0.3], [2.9, 0.22, 0.15], [3.4, -0.05, 0.55]].map(([t, u, z]) => ({ t, u, z, v: 1, b: 1, h: 0.5, life: 0.75 }));
-  NEAR = [...first, ...makeStream(11, 3.6, 17.4, rateOpen), ...makeStream(12, E0, 180, rateEnd)];
-  FAR = [...makeStream(13, 2.5, 17.4, t => rateOpen(t) * 2.2), ...makeStream(14, E0, 180, t => rateEnd(t) * 2.2)];
+  NEAR = [...first, ...makeStream(11, 3.6, 17.4, rateOpen), ...makeStream(12, E0, DUR, rateEnd)];
+  FAR = [...makeStream(13, 2.5, 17.4, t => rateOpen(t) * 2.2), ...makeStream(14, E0, DUR, t => rateEnd(t) * 2.2)];
   for (const k of NEAR) {
     if (k.t > 6.5) continue;
     const depth = 1 - k.z * 0.72, v = SPEED * k.v * (0.55 + 0.45 * depth);

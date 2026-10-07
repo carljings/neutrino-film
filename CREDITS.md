@@ -26,4 +26,5 @@ Noto Serif SC, EB Garamond, IBM Plex Mono, STIX Two Text.
 - KATRIN Collaboration, "Direct neutrino-mass measurement based on 259 days of KATRIN data", *Science* (2025): m < 0.45 eV.
 - K. Hirata et al. (Kamiokande-II) and R. M. Bionta et al. (IMB), *Phys. Rev. Lett.* 58 (1987); E. N. Alekseev et al. (Baksan) (1987): the SN 1987A events.
 - IceCube Collaboration, *Science* 361 (2018): IceCube-170922A and TXS 0506+056.
+- Nobel Prize in Physics 2026: Francis Halzen (NobelPrize.org press release, 6 October 2026; Fermilab news, October 2026).
 - JUNO Collaboration / IHEP: data taking from 26 August 2025; first results November 2025.

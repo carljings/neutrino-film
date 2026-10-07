@@ -2,7 +2,7 @@
 
 export const FPS = 30;
 export const BEAT = 0.5; // 120 BPM grid
-export const DUR = 180;
+export const DUR = 184;
 export const FLUX = 6.5e10; // solar neutrinos through each square centimetre at Earth, per second
 
 export const CUE = {
@@ -29,10 +29,10 @@ export const CUE = {
   mass: [131.6, 141.2],
   // V · Messengers
   nova: [140.8, 155.8], collapse: 143.2, burst: 143.5, light: 147.2, events: [146.4, 154.6],
-  ice: [155.2, 162.8], track: 157.2,
+  ice: [155.2, 166.8], track: 157.2, track2: 162.3, nobel: [161.8, 166.6],
   // Finale
-  cosmos: [162.0, 176.4],
-  end: [174.6, 180], title2: [175.2, 180],
+  cosmos: [166.0, 180.4],
+  end: [178.6, 184], title2: [179.2, 184],
 };
 
 export const SCENES = [
@@ -46,9 +46,9 @@ export const SCENES = [
   ['flavor', 109.0, 132.6],
   ['mass', 131.4, 141.6],
   ['nova', 140.6, 156.2],
-  ['ice', 155.0, 163.2],
-  ['cosmos', 161.8, 176.8],
-  ['rain', 174.4, 180],
+  ['ice', 155.0, 167.2],
+  ['cosmos', 165.8, 180.8],
+  ['rain', 178.4, 184],
 ];
 
 // Chinese on top, English below. {braces} mark words drawn in the accent colour.
@@ -84,9 +84,10 @@ export const CAPTIONS = [
   [145.8, 150.4, '它的中微子比光早三小时到达地球——', 'Its neutrinos reached Earth three hours ahead of its light—'],
   [150.6, 154.8, '探测器抓住了其中二十几个。', 'and detectors caught about two dozen of them.'],
   [155.6, 161.6, '如今，南极冰下的“眼睛”，正追踪几十亿光年外的中微子。', 'Today, eyes deep in Antarctic ice follow neutrinos from billions of light-years away.'],
-  [162.4, 167.0, '大爆炸留下的中微子，至今仍充满整个宇宙。', 'Neutrinos left over from the Big Bang still fill the universe.'],
-  [167.2, 171.4, '它为什么这么轻？宇宙为什么由物质构成？', 'Why are they so light? Why is the universe made of matter?'],
-  [171.6, 175.0, '答案，也许就藏在这些幽灵里。', 'The answers may be hiding in these ghosts.'],
+  [161.8, 166.4, '2026 年，冰立方的开创者哈尔岑获得诺贝尔物理学奖。', "In 2026, IceCube's pioneer, Francis Halzen, won the {Nobel Prize} in Physics."],
+  [166.4, 171.0, '大爆炸留下的中微子，至今仍充满整个宇宙。', 'Neutrinos left over from the Big Bang still fill the universe.'],
+  [171.2, 175.4, '它为什么这么轻？宇宙为什么由物质构成？', 'Why are they so light? Why is the universe made of matter?'],
+  [175.6, 179.0, '答案，也许就藏在这些幽灵里。', 'The answers may be hiding in these ghosts.'],
 ].map(([t0, t1, zh, en]) => ({ t0, t1, zh, en }));
 
 export const CHAPTERS = [
@@ -95,5 +96,5 @@ export const CHAPTERS = [
   { t0: 67.0, t1: 74.8, num: '03', zh: '捕捉', en: 'CAUGHT', color: [90, 160, 255] },
   { t0: 99.8, t1: 107.6, num: '04', zh: '变身', en: 'CHANGE', color: [255, 110, 200] },
   { t0: 141.0, t1: 148.8, num: '05', zh: '信使', en: 'MESSENGERS', color: [190, 220, 255] },
-  { t0: 162.2, t1: 170.0, num: '06', zh: '未解', en: 'UNKNOWN', color: [200, 190, 255] },
+  { t0: 166.2, t1: 174.0, num: '06', zh: '未解', en: 'UNKNOWN', color: [200, 190, 255] },
 ];
